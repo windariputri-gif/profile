@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata Windari - SMA N 2 MENGWI</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 600px;
+            width: 100%;
+            overflow: hidden;
+            animation: slideIn 0.8s ease-out;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 40px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: white;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            animation: bounce 1s ease-out;
+        }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        .header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .header p {
+            font-size: 16px;
+            opacity: 0.9;
+            font-weight: 300;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #667eea;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-icon {
+            font-size: 24px;
+        }
+
+        .info-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid #f0f0f0;
+            font-size: 15px;
+        }
+
+        .info-item:last-child {
+            border-bottom: none;
+        }
+
+        .info-label {
+            font-weight: 600;
+            color: #555;
+        }
+
+        .info-value {
+            color: #764ba2;
+            font-weight: 500;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+            margin-top: 10px;
+        }
+
+        .highlight-box p {
+            color: #333;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        .footer {
+            background: #f8f9fa;
+            padding: 20px;
+            text-align: center;
+            color: #999;
+            font-size: 13px;
+            border-top: 1px solid #eee;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            margin: 5px 5px 5px 0;
+        }
+
+        @media (max-width: 500px) {
+            .header h1 {
+                font-size: 24px;
+            }
+
+            .content {
+                padding: 25px;
+            }
+
+            .info-item {
+                flex-direction: column;
+                gap: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="profile-pic">👩‍🎓</div>
+            <h1>Windari</h1>
+            <p>Siswa SMA N 2 MENGWI - Kelas XII</p>
+        </div>
+
+        <div class="content">
+            <!-- Informasi Dasar -->
+            <div class="section">
+                <div class="section-title">
+                    <span class="section-icon">👤</span>
+                    Informasi Pribadi
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Nama Lengkap</span>
+                    <span class="info-value">Windari</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Usia</span>
+                    <span class="info-value">17 Tahun</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Jenis Kelamin</span>
+                    <span class="info-value">Perempuan</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Tanggal Lahir</span>
+                    <span class="info-value">-</span>
+                </div>
+            </div>
+
+            <!-- Informasi Sekolah -->
+            <div class="section">
+                <div class="section-title">
+                    <span class="section-icon">🏫</span>
+                    Informasi Sekolah
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Nama Sekolah</span>
+                    <span class="info-value">SMA N 2 MENGWI</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Kelas</span>
+                    <span class="info-value">XII (Dua Belas)</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Lokasi</span>
+                    <span class="info-value">Mengwi, Bali</span>
+                </div>
+                <div class="highlight-box">
+                    <p>🎯 <strong>Target:</strong> Meraih prestasi akademik terbaik dan mempersiapkan diri untuk masa depan yang gemilang</p>
+                </div>
+            </div>
+
+            <!-- Kompetensi & Keahlian -->
+            <div class="section">
+                <div class="section-title">
+                    <span class="section-icon">⭐</span>
+                    Kompetensi & Keahlian
+                </div>
+                <div>
+                    <span class="badge">Akademik</span>
+                    <span class="badge">Kepemimpinan</span>
+                    <span class="badge">Komunikasi</span>
+                    <span class="badge">Kreativitas</span>
+                    <span class="badge">Kerja Sama Tim</span>
+                    <span class="badge">Berpikir Kritis</span>
+                </div>
+            </div>
+
+            <!-- Aspirasi -->
+            <div class="section">
+                <div class="section-title">
+                    <span class="section-icon">🚀</span>
+                    Aspirasi Masa Depan
+                </div>
+                <div class="highlight-box">
+                    <p>Menjadi individu yang bermanfaat bagi masyarakat dengan mengembangkan potensi diri melalui pendidikan berkelanjutan dan pengalaman praktis yang bermakna.</p>
+                </div>
+            </div>
+
+            <!-- Motto -->
+            <div class="section">
+                <div class="section-title">
+                    <span class="section-icon">💡</span>
+                    Motto Hidup
+                </div>
+                <div class="highlight-box">
+                    <p><em>"Setiap tantangan adalah kesempatan untuk belajar dan berkembang, dan setiap hari adalah kesempatan baru untuk menjadi versi terbaik dari diriku."</em></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>📅 Dibuat pada: 21 Januari 2026</p>
+            <p>🎓 Siswa SMA N 2 MENGWI | Kelas XII</p>
+        </div>
+    </div>
+</body>
+</html>
